@@ -16,6 +16,7 @@ use bevy_ecs::{
     reflect::ReflectComponent,
     schedule::{IntoScheduleConfigs as _, SystemSet},
     system::{Local, Query},
+    template::FromTemplate,
 };
 use bevy_image::{Image, ImageSampler, TextureAtlasLayout};
 use bevy_math::{URect, UVec2, Vec2};
@@ -463,7 +464,7 @@ pub struct ImageFontCharacter {
 }
 
 /// Text rendered using an [`ImageFont`].
-#[derive(Debug, Clone, Reflect, Default, Component, Setters)]
+#[derive(Debug, Clone, Reflect, Default, Component, Setters, FromTemplate)]
 #[reflect(Component, Default, Debug)]
 #[setters(into)]
 #[non_exhaustive]

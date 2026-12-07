@@ -119,6 +119,7 @@ bevy = { version = "0.20", default-features = false, features = [
     "multi_threaded",
     "bevy_ui",
     "bevy_ui_render",
+    "bevy_scene",
     "png",
     "x11",
 ] }
